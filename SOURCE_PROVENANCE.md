@@ -13,4 +13,4 @@ The frozen SDK archive has SHA-256 `c20e0df845471403b307dc5841d72d5ccb560b129d03
 - [SiFive Newlib license clarification](https://sourceware.org/pipermail/cygwin-cvs/2017q3/013385.html)
 - [Mozilla CA source snapshot](https://github.com/bagder/ca-bundle/tree/bcc414c5b5282f9321651bf71dc1e254ae87e3f8)
 
-The SDK is a customized build, not a byte-for-byte reproduction of an official Arduino release. This provenance record is not a substitute for complete applicable license texts, notices or corresponding source obligations. Binary distribution remains pending.
+The SDK is a customized build, not a byte-for-byte reproduction of an official Arduino release. This provenance record is not a substitute for complete applicable license texts, notices or corresponding source obligations. [Rev5 is published](https://github.com/kolafedyryc-hash/esp32-c2-arduino-iot-edition/releases/tag/v1.0.5-rev5). The remaining licensing checks are documented in [LICENSING.md](LICENSING.md).
